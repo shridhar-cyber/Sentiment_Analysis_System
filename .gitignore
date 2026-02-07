@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files (IMPORTANT)
+data/
+*.csv
+
+# Model files (optional – keep if small)
+*.pkl
+
+# OS files
+.DS_Store
